@@ -1,0 +1,14 @@
+{
+  "pathlo": {
+    "latestVersion": "1.0.2",
+    "minRequiredVersion": "1.0.2",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.raulplay.pathlo",
+    "message": "A new version of Pathlo is available with fixes and improvements."
+  },
+  "bloxlo": {
+    "latestVersion": "1.0.2",
+    "minRequiredVersion": "1.0.2",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.raulplay.bloxlo",
+    "message": "A new version of Bloxlo is available with smoother controls and fixes."
+  }
+}
